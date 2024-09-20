@@ -19,11 +19,17 @@ Third Party Access
 Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
 
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+
 [Google Play Services](https://www.google.com/policies/privacy/)
+
 [Facebook](https://www.facebook.com/about/privacy/update/printable)
+
 [Unity](https://unity3d.com/legal/privacy-policy)
+
 [AppLovin](https://www.applovin.com/privacy/)
+
 [Vungle](https://vungle.com/privacy/)
+
 [Adjust](https://www.adjust.com/terms/privacy-policy)
 
 
